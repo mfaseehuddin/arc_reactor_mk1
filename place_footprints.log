@@ -1,0 +1,43 @@
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 674:Plugin executed on: 'darwin'
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 675:Plugin executed with python version: '3.9.13 (v3.9.13:6de2ca5339, May 17 2022, 11:37:23) \n[Clang 13.0.0 (clang-1300.0.29.30)]'
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 676:KiCad build version: 9.0.1
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 677:Plugin version: 4.0.1
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 678:Frame repr: <wx._core.Frame object at 0x11f0be790>
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.place_footprints 121:getting a list of all footprints on board
+05-01 01:11:53 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 717:Reference footprint='D2'
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 94:By Sheet GUI initialized
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 103:Ref fp:Footprint(ref='D2', fp=<pcbnew.FOOTPRINT; proxy of <Swig Object of type 'FOOTPRINT *' at 0x34959aa80> >, fp_id='ED85927B-4157-402F-AAE1-7CEB06BD0840', sheet_id=['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES1/'], filename=['SMD_DrivenLEDs.kicad_sch', 'SMD_LEDRES_0805.kicad_sch'])
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 104:Levels:['SMD_DrivenLEDs.kicad_sch', 'SMD_LEDRES_0805.kicad_sch']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 106:Selecting: 2
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 110:Should invoke level_changed()
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 288:Level_changed() invoked
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 291:self.ref_fp.sheet_id[index] = '/DrivenLEDs/SMD_LEDRES1/'
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 292:self.ref_fp.sheet_id = ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES1/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.place_footprints 284:constructing a list of sheets suitable for replication on level:'/DrivenLEDs/SMD_LEDRES1/', file:'SMD_LEDRES_0805.kicad_sch'
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.place_footprints 308:suitable sheets are:[['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES2/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES3/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES4/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES5/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES6/']]
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 306:self.list_sheetsChoices: [['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES2/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES3/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES4/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES5/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES6/']]
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES1/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES6/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES2/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES3/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES4/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES5/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 309:fp.sheet_id: ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES/']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 314:self.ref_list: ['D7', 'D3', 'D4', 'D5', 'D6', 'D1']
+05-01 01:11:54 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 267:Selection: [0, 1, 2, 3, 4, 5]
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 195:Saving config sheet
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 213:Preparing config for sheet circular
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 227:Saving config file
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 229:Saved the config file
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 746:Sheets selected: [['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES3/'], ['/DrivenLEDs/', '/DrivenLEDs/SMD_LEDRES5/']]
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 755:Footprints to place: ['D2', 'D4', 'D6']
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 359:Starting placing with circular layout
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 369:reference footprint position at: VECTOR2I(150000000, 80000000)
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 374:rotation center at: (150000000, 102000000.0)
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 506:Text of: D2 has property "Keep upright" rotation might not look as intended
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 506:Text of: D2 has property "Keep upright" rotation might not look as intended
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 506:Text of: D2 has property "Keep upright" rotation might not look as intended
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 506:Text of: D2 has property "Keep upright" rotation might not look as intended
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 506:Text of: D2 has property "Keep upright" rotation might not look as intended
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.place_footprints 506:Text of: D2 has property "Keep upright" rotation might not look as intended
+05-01 01:12:04 com_github_MitjaNemec_PlaceFootprints.action_place_footprints 773:Placing complete

@@ -1,0 +1,561 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "d927c324-f64f-4ade-a7ff-20873f4da86e")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 144.78 99.06) (xy 146.05 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53cb8430-9a66-4943-b34b-cf08f3a5b3d9")
+	)
+	(wire
+		(pts
+			(xy 153.67 99.06) (xy 158.75 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7484eb1c-7c6d-42a0-8264-df294f4af066")
+	)
+	(wire
+		(pts
+			(xy 132.08 99.06) (xy 137.16 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc23db8-468f-4cd3-b212-036b46e478c4")
+	)
+	(hierarchical_label "A"
+		(shape input)
+		(at 158.75 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "08d8df1a-0e82-4944-a3ef-37aa29529916")
+	)
+	(hierarchical_label "K"
+		(shape output)
+		(at 132.08 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdcf5b96-a3b6-4368-bb65-ddefcb163515")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 149.86 99.06 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ef382c2-dda3-498d-bdc8-40c8dfa33029")
+		(property "Reference" "R1"
+			(at 149.86 92.71 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 149.86 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 149.86 100.838 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 149.86 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "44b9607a-f385-4a7d-92e7-d657230f9ae0")
+		)
+		(pin "1"
+			(uuid "7cc2f5a5-9161-45f5-81f2-4dc36d561725")
+		)
+		(instances
+			(project "arc_reactor_mk1"
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/31808d2a-3428-4a23-a817-3c3a1b1b560e"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/3206ba00-2397-4ca5-99af-01812bb90228"
+					(reference "R3")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/79f67d7c-d7d0-479d-9178-ff2e972a3f18"
+					(reference "R5")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/871536f7-a2b1-459e-8e7a-52f3e91f0c0a"
+					(reference "R1")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/ad63ccae-faf7-4015-971c-994e75446319"
+					(reference "R2")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/d82503ca-e9ea-4630-9ce2-11a308dc1eef"
+					(reference "R7")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/ebab416c-a4bb-4300-ba41-dcebb250cf60"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 140.97 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed85927b-4157-402f-aae1-7ceb06bd0840")
+		(property "Reference" "D1"
+			(at 139.3825 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 139.3825 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 140.97 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 140.97 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 140.97 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 140.97 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "92e0d2ee-b4f0-4b92-9002-e91e646073bd")
+		)
+		(pin "2"
+			(uuid "0817d569-7e12-427d-8660-94c999724fd6")
+		)
+		(instances
+			(project "arc_reactor_mk1"
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/31808d2a-3428-4a23-a817-3c3a1b1b560e"
+					(reference "D6")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/3206ba00-2397-4ca5-99af-01812bb90228"
+					(reference "D3")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/79f67d7c-d7d0-479d-9178-ff2e972a3f18"
+					(reference "D5")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/871536f7-a2b1-459e-8e7a-52f3e91f0c0a"
+					(reference "D1")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/ad63ccae-faf7-4015-971c-994e75446319"
+					(reference "D2")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/d82503ca-e9ea-4630-9ce2-11a308dc1eef"
+					(reference "D7")
+					(unit 1)
+				)
+				(path "/ccdf999f-80a5-4e91-98ad-586f4a294d67/e2d98c48-ac9d-4e06-85d1-869ece919411/ebab416c-a4bb-4300-ba41-dcebb250cf60"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
